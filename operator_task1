@@ -1,0 +1,98 @@
+package tharani;
+
+public class thara {
+	public static void main(String[] args) {
+		
+//		n5
+		int a=5;
+		int b=a++ + ++a;
+		System.out.println(b);
+		
+//		n6
+		a=7;
+		String s1=(a%2==0)?"The number is even":"The number is odd";
+		System.out.println(s1);
+		
+//		n7
+		b=1;
+		a=15;
+		int d=3;
+		System.out.println(d%3==0 && a%5==0);
+		System.out.println(a%3==0 && a%5==0);
+		System.out.println(b%3==0 && b%5==0);
+		System.out.println(d%3==0 && d%5==0);
+		
+//		n8
+		a=4;
+		b=5;
+		System.out.println(a/b);
+		System.out.println((double)a/b);
+		System.out.println((double)a%b);
+		
+//		n15
+		int m =97;
+		m=33;
+		m=47;
+		if(m>=40) {
+			System.out.println("true");
+		}
+		else {
+			System.out.println(false);
+		}
+			
+		
+//		2. if
+//		n1
+		int i=59;
+		if(i>=0) {
+			System.out.println("Positive");
+		}
+		else {
+			System.out.println("negative");
+		}
+		
+//		n2
+		int age=19;
+		if(age>18) {
+			System.out.println("Adult");
+		}
+		
+//		n3
+		i=49;
+		if(i%7==0) {
+			System.out.println("The number is divisible by 7");
+		}
+		
+//		n4
+		int bill=2800;
+		if(bill>=1000) {
+		    System.out.println("Eligible for discount");
+		}
+		
+//		n6
+		int y=2024;
+		if(y%4==0) {
+			System.out.println("The year is divisible by 4");
+		}
+		
+//		n7
+		i=90;
+		if(i>=10 & i<=99) {
+			System.out.println("Two digit");
+		}
+		
+//		n8
+		String s=null;
+		if(s==null) {
+			System.out.println("empty");
+		}
+		
+//		n9
+		i=68;
+		if(i>=1 & i<=100) {
+			System.out.println("A numer is lies between 1-100");
+		}
+		
+	}
+
+}
