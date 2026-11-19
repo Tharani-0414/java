@@ -1,0 +1,37 @@
+package tharani;
+
+public class op {
+	public static void main(String[] args) {
+		
+//		n12
+		int m=20;
+		if(m*10==200) {
+			System.out.println("The num is mul of 10");
+		}
+		else {
+			System.out.println("not");
+		}
+		
+//		n13
+		int temp=40;
+		if(temp>=35) {
+			System.out.println("Hot day");
+		}
+		
+//		n14
+		int n=4;
+		if(n>0 & n%2==0) {
+			System.out.println("A number is both positive and even");
+		}
+		
+//		n15
+		int e=57;
+		int E=57;
+		if(e==E) {
+			System.out.println("equal");
+		}
+		
+	}
+	                                                                                                                                                                                                                                                                                                                                                                                                                                                         
+
+}
