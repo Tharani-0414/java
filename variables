@@ -1,0 +1,46 @@
+package first;
+
+public class variables {
+	
+//	variables
+	int f=6; 
+	void add() {
+		int a=5;
+		int b=4;
+		System.out.println(a+b);
+		System.out.println(f+b);
+		System.out.println(f+a);
+	}
+	
+	
+    void mul() {
+    	int a=6;
+    	int b=2;
+//    	int f=5;
+    	System.out.println(a*b);
+    	System.out.println(a*f);
+    	System.out.println(b*f);
+    	System.out.println(f*f);
+    }
+    
+    void sub() {
+		int a=5;
+		int b=4;
+		System.out.println(a-b);
+		System.out.println(f-b);
+		System.out.println(f-a);
+		System.out.println(f-f);
+	}
+
+	
+	public static void main(String[] args) {
+		variables os=new variables();
+		os.add();	
+		System.out.println("--------------");
+		os.mul();
+		System.out.println("------------");
+		os.sub();
+		
+	}
+
+}
