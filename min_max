@@ -1,0 +1,30 @@
+package first;
+
+public class min_max {
+	public static void main(String[] args) {
+		
+//		find minimum value
+		int ar[]= {96,89,76,90,65,34,78};
+		int min=ar[0];
+//		System.out.println("int i minimum = "+min);
+		for(int i=0;i<ar.length;i++) {
+			if(ar[i]<=min) {
+				min=ar[i];
+			}
+		}
+		System.out.println(min);
+		
+		
+//		find maximum value
+		int ra[]= {56,89,90,35,889,87};
+		int max=ra[0];
+		for(int j=0;j<ra.length;j++) {
+			if(ra[j]>max) {
+				max=ra[j];
+			}
+		}
+		System.out.println(max);
+		
+	}
+
+}
