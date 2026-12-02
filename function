@@ -1,0 +1,64 @@
+package first;
+
+public class function {
+	
+//	without arg and without return
+	int c=5;
+	void sum() {
+		int a=98;
+		int b=6;
+		System.out.println(a+b);
+		System.out.println(a-b);
+		System.out.println(b*c);
+		System.out.println("------------");
+	}
+	
+	
+//	with arg and without return
+	void de(String name,int age,char gender) {
+		System.out.println("Name:"+name+"  "+ "Age:"+age+"  "+ "Gender:"+gender+" ");	
+	}
+	
+	
+//	without arg and with return
+	int re() {
+		int age=32;
+		return age;
+	}
+	String th() {
+	String na="Java Full Stack Web Development";
+	return na;
+	}
+	
+	
+//	with arg and with return
+	int ag(int age) {
+		return age;
+	}
+	String ke(String name) {
+		return name;
+	}
+	float sl(float num) {
+		return num;
+	}
+	char ch(char c) {
+		return c;
+	}
+	
+
+	public static void main(String[] args) {
+		function of=new function();
+		of.sum();
+		of.de("thara", 19, 'F');
+		of.de("vikas", 19, 'M');
+		System.out.println("------------");
+		System.out.println(of.re());
+		System.out.println(of.th());
+		System.out.println("------------");
+		System.out.println(4);
+		System.out.println("keerthi");
+		System.out.println(4.89f);
+		System.out.println('J');
+		
+	}
+}
