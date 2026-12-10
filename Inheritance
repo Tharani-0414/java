@@ -1,0 +1,53 @@
+package first;
+
+import java.util.Scanner;
+
+class sign{
+	String username="thara";
+	int password=123;
+	void details() {
+		System.out.println(username+" "+password);
+	}
+	
+}
+
+class log extends sign{
+	Scanner sc=new Scanner(System.in);
+	 log() {
+		String u=sc.next();
+		int p=sc.nextInt();
+		if(username.equals(u)){
+			if(password==p) {
+				System.out.println("login successfull");
+			}
+
+		else {
+			System.out.println("Invalid username");
+		}}
+		
+		else {
+			System.out.println("Invalid password");
+		}
+		
+	}
+	 
+	 class reset extends sign{
+		 void add() {
+			 System.out.println("Welcome to reset page");
+			 details();
+		 }
+	 }
+	
+}
+
+public class inhe {
+	public static void main(String[] args) {
+		
+		sign obj=new sign();
+		obj.details();
+		log ob=new log();
+
+	}
+
+}
+
