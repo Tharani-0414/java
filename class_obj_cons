@@ -1,0 +1,38 @@
+package first;
+
+//class
+class op{  
+ 
+	int a=3;
+	int b=5;
+	
+//	constructor
+	op() { 
+		int a=90;
+		int b=9;
+		System.out.println(a+b);
+	
+}
+   void su(){
+	   int a=8;
+	   int b=45;
+	   System.out.println(a-b);
+   }
+   
+   void in() {
+	   System.out.println(a*b);
+   }
+}
+
+public class opp {
+	
+	public static void main(String[] args) {
+		op obj=new op();
+//		obj
+		obj.su();     
+		obj.in();
+		
+		
+	}
+
+}
